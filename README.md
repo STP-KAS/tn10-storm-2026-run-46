@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 > **Experimental. We are just trying this.** [Disclaimer](DISCLAIMER.md) · Kaspa Testnet-10 only; tKAS has no value.
 >
 > **This is a pre-run. Pre-run 46.** It is not the Wednesday run. It is not the Tuesday run. It is not pre-run 1 to 45, and it does not edit their repos. A read does not start a runner.
@@ -22,3 +26,12 @@ Plan, lock, and the prediction are in [plan/PLAN.md](plan/PLAN.md), [locks/LOCKE
 While the heavy lane is on, it slows other users' low-fee transactions on our node. We say so here.
 
 The minute table is [counts/chain/TEMPLATE.md](counts/chain/TEMPLATE.md). The phase map is [counts/FINDINGS-MAP.md](counts/FINDINGS-MAP.md). The lessons are [logs/LESSONS.md](logs/LESSONS.md).
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
